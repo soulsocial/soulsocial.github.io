@@ -107,6 +107,20 @@
 
           "followers_graphql_doc_id": "284797047911918316998205836755", 
     "following_graphql_doc_id": "16104639286363954576550227636",
+
+       // true: if GraphQL returns a repeated cursor, restart the affected list
+// once from page 1 using WebView.
+// false: stop the sync and keep the previous saved results.
+"enable_graphql_cursor_webview_recovery": true,
+
+    "_comment_posts_graphql_doc_id": "GraphQL ID used to fetch posts for Sync Interactions.",
+"posts_graphql_doc_id": "28975909992013618",
+
+"_comment_likers_graphql_doc_id": "GraphQL ID used to fetch the list of people who liked a post.",
+"likers_graphql_doc_id": "28992206833783970",
+
+"_comment_enable_video_view_counts": "True enables video view counts and extra requests when needed. False skips those extra requests and hides the view-count sections.",
+"enable_video_view_counts": false,
     
 
 
