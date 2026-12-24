@@ -1,177 +1,177 @@
 { 
-  "version": "1.13",
+  "version": "1.14",
   "messages": {
    "en": [
     "<b>What's New</b>",
-    "<ul><li>Keep or delete account history when logging out</li><li>Safer account switching and login guidance.</li><li>Follow/UnFollow Fixed</li><li>Followers And Interactions Sync Fixed</li><li>Resolved issues with stories.</li><li>General stability improvements.</li><li>Rate Us 5 Stars For More Features</li></ul>"
+    "<ul><li>Followers And Interactions Sync Fixed</li><li>New Followers Notificatons Reminder</li><li>New Search Profile For Highlights, Stories And Profile Photo</li><li>Keep or delete account history when logging out</li><li>Safer account switching and login guidance.</li><li>Follow/UnFollow Fixed</li><li>Resolved issues with stories.</li><li>General stability improvements.</li><li>Rate Us 5 Stars For More Features</li></ul>"
   ],
   "de": [
     "<b>Was ist neu</b>",
-    "<ul><li>Kontoverlauf beim Abmelden behalten oder löschen</li><li>Sichererer Kontowechsel und Anmeldehilfe.</li><li>Folgen/Entfolgen behoben</li><li>Synchronisierung von Followern und Interaktionen behoben</li><li>Probleme mit Storys behoben.</li><li>Allgemeine Stabilitätsverbesserungen.</li><li>Bewerte uns mit 5 Sternen für mehr Funktionen</li></ul>"
+    "<ul><li>Synchronisierung von Followern und Interaktionen behoben</li><li>Benachrichtigungserinnerung für neue Follower</li><li>Neue Profilsuche für Highlights, Storys und Profilfotos</li><li>Kontoverlauf beim Abmelden behalten oder löschen</li><li>Sichererer Kontowechsel und Anmeldehilfe.</li><li>Folgen/Entfolgen behoben</li><li>Probleme mit Storys behoben.</li><li>Allgemeine Stabilitätsverbesserungen.</li><li>Bewerte uns mit 5 Sternen für mehr Funktionen</li></ul>"
   ],
   "hi": [
     "<b>नया क्या है</b>",
-    "<ul><li>लॉग आउट करते समय खाता इतिहास रखें या हटाएं</li><li>सुरक्षित खाता स्विचिंग और लॉगिन मार्गदर्शन।</li><li>फ़ॉलो/अनफ़ॉलो ठीक किया गया</li><li>फ़ॉलोअर्स और इंटरैक्शन सिंक ठीक किया गया</li><li>स्टोरीज़ से जुड़ी समस्याएं हल की गईं।</li><li>सामान्य स्थिरता में सुधार।</li><li>अधिक सुविधाओं के लिए हमें 5 स्टार रेट करें</li></ul>"
+    "<ul><li>फ़ॉलोअर्स और इंटरैक्शन सिंक ठीक किया गया</li><li>नए फ़ॉलोअर्स नोटिफिकेशन रिमाइंडर</li><li>हाइलाइट्स, स्टोरीज़ और प्रोफ़ाइल फ़ोटो के लिए नई प्रोफ़ाइल खोज</li><li>लॉग आउट करते समय अकाउंट हिस्ट्री रखें या हटाएं</li><li>अधिक सुरक्षित अकाउंट स्विचिंग और लॉगिन मार्गदर्शन।</li><li>फ़ॉलो/अनफ़ॉलो ठीक किया गया</li><li>स्टोरीज़ से जुड़ी समस्याएं हल की गईं।</li><li>सामान्य स्थिरता में सुधार।</li><li>अधिक फ़ीचर्स के लिए हमें 5 स्टार रेटिंग दें</li></ul>"
   ],
   "be": [
     "<b>Што новага</b>",
-    "<ul><li>Захоўвайце або выдаляйце гісторыю ўліковага запісу пры выхадзе</li><li>Больш бяспечнае пераключэнне ўліковых запісаў і падказкі па ўваходзе.</li><li>Выпраўлена падпіска/адпіска</li><li>Выпраўлена сінхранізацыя падпісчыкаў і ўзаемадзеянняў</li><li>Вырашаны праблемы з гісторыямі.</li><li>Агульныя паляпшэнні стабільнасці.</li><li>Ацаніце нас на 5 зорак, каб атрымаць больш функцый</li></ul>"
+    "<ul><li>Выпраўлена сінхранізацыя падпісчыкаў і ўзаемадзеянняў</li><li>Напамін аб апавяшчэннях пра новых падпісчыкаў</li><li>Новы пошук профілю для актуальнага, гісторый і фота профілю</li><li>Захоўвайце або выдаляйце гісторыю акаўнта пры выхадзе</li><li>Больш бяспечнае пераключэнне акаўнтаў і падказкі для ўваходу.</li><li>Выпраўлена падпіска/адпіска</li><li>Вырашаны праблемы з гісторыямі.</li><li>Агульныя паляпшэнні стабільнасці.</li><li>Ацаніце нас на 5 зорак, каб атрымаць больш функцый</li></ul>"
   ],
   "fi": [
     "<b>Mitä uutta</b>",
-    "<ul><li>Säilytä tai poista tilihistoria uloskirjautumisen yhteydessä</li><li>Turvallisempi tilin vaihto ja kirjautumisohjeet.</li><li>Seuraa / lopeta seuraaminen korjattu</li><li>Seuraajien ja vuorovaikutusten synkronointi korjattu</li><li>Tarinoihin liittyvät ongelmat ratkaistu.</li><li>Yleisiä vakauden parannuksia.</li><li>Anna meille 5 tähteä saadaksesi lisää ominaisuuksia</li></ul>"
+    "<ul><li>Seuraajien ja vuorovaikutusten synkronointi korjattu</li><li>Ilmoitusmuistutus uusista seuraajista</li><li>Uusi profiilihaku kohokohdille, tarinoille ja profiilikuvalle</li><li>Säilytä tai poista tilihistoria kirjautuessasi ulos</li><li>Turvallisempi tilin vaihto ja kirjautumisohjeet.</li><li>Seuraaminen/seuraamisen lopettaminen korjattu</li><li>Tarinoihin liittyvät ongelmat ratkaistu.</li><li>Yleisiä vakauden parannuksia.</li><li>Arvostele meidät 5 tähdellä saadaksesi lisää ominaisuuksia</li></ul>"
   ],
   "ru": [
     "<b>Что нового</b>",
-    "<ul><li>Сохраняйте или удаляйте историю аккаунта при выходе</li><li>Более безопасное переключение аккаунтов и подсказки для входа.</li><li>Исправлена подписка и отписка</li><li>Исправлена синхронизация подписчиков и взаимодействий</li><li>Устранены проблемы с историями.</li><li>Общие улучшения стабильности.</li><li>Оцените нас на 5 звезд, чтобы получить больше функций</li></ul>"
+    "<ul><li>Исправлена синхронизация подписчиков и взаимодействий</li><li>Напоминание об уведомлениях о новых подписчиках</li><li>Новый поиск профиля для актуального, историй и фото профиля</li><li>Сохраняйте или удаляйте историю аккаунта при выходе</li><li>Более безопасное переключение аккаунтов и подсказки для входа.</li><li>Исправлена подписка и отписка</li><li>Решены проблемы с историями.</li><li>Общие улучшения стабильности.</li><li>Оцените нас на 5 звезд, чтобы получить больше функций</li></ul>"
   ],
   "pt": [
     "<b>Novidades</b>",
-    "<ul><li>Mantenha ou exclua o histórico da conta ao sair</li><li>Alternância de conta mais segura e orientação de login.</li><li>Seguir/Deixar de seguir corrigido</li><li>Sincronização de seguidores e interações corrigida</li><li>Problemas com stories resolvidos.</li><li>Melhorias gerais de estabilidade.</li><li>Avalie-nos com 5 estrelas para mais recursos</li></ul>"
+    "<ul><li>Sincronização de seguidores e interações corrigida</li><li>Lembrete de notificações de novos seguidores</li><li>Nova pesquisa de perfil para destaques, stories e foto de perfil</li><li>Mantenha ou exclua o histórico da conta ao sair</li><li>Alternância de contas mais segura e orientações de login.</li><li>Seguir/Deixar de seguir corrigido</li><li>Problemas com stories resolvidos.</li><li>Melhorias gerais de estabilidade.</li><li>Avalie-nos com 5 estrelas para mais recursos</li></ul>"
   ],
   "bg": [
     "<b>Какво ново</b>",
-    "<ul><li>Запазване или изтриване на историята на акаунта при излизане</li><li>По-безопасно превключване на акаунти и насоки за влизане.</li><li>Поправено следване/спиране на следването</li><li>Поправена синхронизация на последователи и взаимодействия</li><li>Решени проблеми с историите.</li><li>Общи подобрения на стабилността.</li><li>Оценете ни с 5 звезди за повече функции</li></ul>"
+    "<ul><li>Синхронизирането на последователи и взаимодействия е поправено</li><li>Напомняне за известия за нови последователи</li><li>Ново търсене на профил за акценти, истории и профилна снимка</li><li>Запазете или изтрийте историята на акаунта при излизане</li><li>По-безопасно превключване на акаунти и насоки за влизане.</li><li>Последването/отпоследването е поправено</li><li>Решени са проблеми с историите.</li><li>Общи подобрения на стабилността.</li><li>Оценете ни с 5 звезди за повече функции</li></ul>"
   ],
   "fil": [
-    "<b>Ano'ng Bago</b>",
-    "<ul><li>Panatilihin o tanggalin ang history ng account kapag nag-log out</li><li>Mas ligtas na paglipat ng account at gabay sa pag-login.</li><li>Naayos na ang Follow/UnFollow</li><li>Naayos na ang Sync ng Followers at Interactions</li><li>Nalutas ang mga isyu sa stories.</li><li>Pangkalahatang pagpapabuti sa katatagan.</li><li>I-rate Kami ng 5 Stars Para sa Higit Pang Features</li></ul>"
+    "<b>Ano ang Bago</b>",
+    "<ul><li>Naayos ang Pag-sync ng Mga Tagasunod at Interaksyon</li><li>Paalala sa Mga Abiso ng Bagong Tagasunod</li><li>Bagong Paghahanap ng Profile Para sa Highlights, Stories at Larawan sa Profile</li><li>Panatilihin o tanggalin ang kasaysayan ng account kapag nagla-log out</li><li>Mas ligtas na pagpapalit ng account at gabay sa pag-login.</li><li>Naayos ang Follow/Unfollow</li><li>Nalutas ang mga isyu sa stories.</li><li>Pangkalahatang pagpapabuti ng katatagan.</li><li>I-rate Kami ng 5 Bituin Para sa Higit Pang Mga Tampok</li></ul>"
   ],
   "lt": [
     "<b>Kas naujo</b>",
-    "<ul><li>Išsaugokite arba ištrinkite paskyros istoriją atsijungdami</li><li>Saugesnis paskyrų perjungimas ir prisijungimo instrukcijos.</li><li>Pataisytas sekimas / sekimo nutraukimas</li><li>Pataisytas sekėjų ir sąveikų sinchronizavimas</li><li>Išspręstos problemos su istorijomis.</li><li>Bendri stabilumo patobulinimai.</li><li>Įvertinkite mus 5 žvaigždutėmis, kad gautumėte daugiau funkcijų</li></ul>"
+    "<ul><li>Ištaisytas sekėjų ir sąveikų sinchronizavimas</li><li>Priminimas apie naujų sekėjų pranešimus</li><li>Nauja profilio paieška svarbiausiems momentams, istorijoms ir profilio nuotraukai</li><li>Išsaugokite arba ištrinkite paskyros istoriją atsijungdami</li><li>Saugesnis paskyrų perjungimas ir prisijungimo patarimai.</li><li>Ištaisytas sekimas / sekimo atšaukimas</li><li>Išspręstos istorijų problemos.</li><li>Bendri stabilumo patobulinimai.</li><li>Įvertinkite mus 5 žvaigždutėmis, kad gautumėte daugiau funkcijų</li></ul>"
   ],
   "hr": [
     "<b>Što je novo</b>",
-    "<ul><li>Zadržite ili izbrišite povijest računa prilikom odjave</li><li>Sigurnije prebacivanje računa i upute za prijavu.</li><li>Popravljeno praćenje/prestanak praćenja</li><li>Popravljena sinkronizacija pratitelja i interakcija</li><li>Riješeni problemi s pričama.</li><li>Opća poboljšanja stabilnosti.</li><li>Ocijenite nas s 5 zvjezdica za više značajki</li></ul>"
+    "<ul><li>Ispravljena sinkronizacija pratitelja i interakcija</li><li>Podsjetnik na obavijesti o novim pratiteljima</li><li>Novo pretraživanje profila za istaknute objave, priče i profilnu fotografiju</li><li>Zadržite ili izbrišite povijest računa prilikom odjave</li><li>Sigurnije prebacivanje računa i upute za prijavu.</li><li>Ispravljeno praćenje/prestanak praćenja</li><li>Riješeni problemi s pričama.</li><li>Opća poboljšanja stabilnosti.</li><li>Ocijenite nas s 5 zvjezdica za više značajki</li></ul>"
   ],
   "fr": [
     "<b>Nouveautés</b>",
-    "<ul><li>Conserver ou supprimer l'historique du compte lors de la déconnexion</li><li>Changement de compte plus sûr et conseils de connexion.</li><li>Suivi/Désabonnement corrigé</li><li>Synchronisation des abonnés et des interactions corrigée</li><li>Problèmes liés aux stories résolus.</li><li>Améliorations générales de la stabilité.</li><li>Notez-nous 5 étoiles pour plus de fonctionnalités</li></ul>"
+    "<ul><li>Synchronisation des abonnés et des interactions corrigée</li><li>Rappel des notifications de nouveaux abonnés</li><li>Nouvelle recherche de profil pour les stories à la une, les stories et la photo de profil</li><li>Conservez ou supprimez l'historique du compte lors de la déconnexion</li><li>Changement de compte plus sûr et conseils de connexion.</li><li>Suivi / désabonnement corrigé</li><li>Problèmes liés aux stories résolus.</li><li>Améliorations générales de la stabilité.</li><li>Notez-nous 5 étoiles pour plus de fonctionnalités</li></ul>"
   ],
   "hu": [
     "<b>Újdonságok</b>",
-    "<ul><li>Fiókelőzmények megőrzése vagy törlése kijelentkezéskor</li><li>Biztonságosabb fiókváltás és bejelentkezési útmutató.</li><li>Követés/Kikövetés javítva</li><li>Követők és interakciók szinkronizálása javítva</li><li>Történetekkel kapcsolatos problémák megoldva.</li><li>Általános stabilitási fejlesztések.</li><li>Értékeljen minket 5 csillagra a további funkciókért</li></ul>"
+    "<ul><li>Követők és interakciók szinkronizálása javítva</li><li>Emlékeztető az új követőkről szóló értesítésekhez</li><li>Új profilkeresés kiemelésekhez, történetekhez és profilképhez</li><li>Fiókelőzmények megtartása vagy törlése kijelentkezéskor</li><li>Biztonságosabb fiókváltás és bejelentkezési útmutató.</li><li>Követés/követés leállítása javítva</li><li>A történetekkel kapcsolatos hibák megoldva.</li><li>Általános stabilitási fejlesztések.</li><li>Értékelj minket 5 csillaggal még több funkcióért</li></ul>"
   ],
   "uk": [
     "<b>Що нового</b>",
-    "<ul><li>Зберігайте або видаляйте історію облікового запису під час виходу</li><li>Безпечніше перемикання облікових записів та підказки для входу.</li><li>Виправлено підписку/відписку</li><li>Виправлено синхронізацію підписників та взаємодій</li><li>Вирішено проблеми з історіями.</li><li>Загальні покращення стабільності.</li><li>Оцініть нас на 5 зірок, щоб отримати більше функцій</li></ul>"
+    "<ul><li>Виправлено синхронізацію підписників та взаємодій</li><li>Нагадування про сповіщення про нових підписників</li><li>Новий пошук профілю для актуального, історій та фото профілю</li><li>Зберігайте або видаляйте історію акаунта під час виходу</li><li>Безпечніше перемикання акаунтів та підказки для входу.</li><li>Виправлено підписку/відписку</li><li>Вирішено проблеми з історіями.</li><li>Загальні покращення стабільності.</li><li>Оцініть нас на 5 зірок, щоб отримати більше функцій</li></ul>"
   ],
   "sk": [
     "<b>Čo je nové</b>",
-    "<ul><li>Ponechať alebo odstrániť históriu účtu pri odhlásení</li><li>Bezpečnejšie prepínanie účtov a pokyny na prihlásenie.</li><li>Opravené sledovanie/zrušenie sledovania</li><li>Opravená synchronizácia sledovateľov a interakcií</li><li>Vyriešené problémy s príbehmi.</li><li>Všeobecné vylepšenia stability.</li><li>Ohodnoťte nás 5 hviezdičkami pre viac funkcií</li></ul>"
+    "<ul><li>Opravená synchronizácia sledovateľov a interakcií</li><li>Pripomienka upozornení na nových sledovateľov</li><li>Nové vyhľadávanie profilu pre výbery, príbehy a profilovú fotku</li><li>Ponechajte alebo odstráňte históriu účtu pri odhlásení</li><li>Bezpečnejšie prepínanie účtov a pokyny na prihlásenie.</li><li>Opravené sledovanie / zrušenie sledovania</li><li>Vyriešené problémy s príbehmi.</li><li>Všeobecné vylepšenia stability.</li><li>Ohodnoťte nás 5 hviezdičkami pre viac funkcií</li></ul>"
   ],
   "sl": [
     "<b>Kaj je novega</b>",
-    "<ul><li>Ohranite ali izbrišite zgodovino računa ob odjavi</li><li>Varnejše preklapljanje med računi in navodila za prijavo.</li><li>Popravljeno sledenje/prenehanje sledenja</li><li>Popravljena sinhronizacija sledilcev in interakcij</li><li>Odpravljene težave z zgodbami.</li><li>Splošne izboljšave stabilnosti.</li><li>Ocenite nas s 5 zvezdicami za več funkcij</li></ul>"
+    "<ul><li>Odpravljena sinhronizacija sledilcev in interakcij</li><li>Opomnik za obvestila o novih sledilcih</li><li>Novo iskanje profila za poudarke, zgodbe in profilno fotografijo</li><li>Ohranite ali izbrišite zgodovino računa ob odjavi</li><li>Varnejše preklapljanje med računi in navodila za prijavo.</li><li>Odpravljeno sledenje/prenehanje sledenja</li><li>Odpravljene težave z zgodbami.</li><li>Splošne izboljšave stabilnosti.</li><li>Ocenite nas s 5 zvezdicami za več funkcij</li></ul>"
   ],
   "ca": [
     "<b>Novetats</b>",
-    "<ul><li>Conserva o suprimeix l'historial del compte en tancar la sessió</li><li>Canvi de compte més segur i guia d'inici de sessió.</li><li>S'ha corregit Seguir/Deixar de seguir</li><li>S'ha corregit la sincronització de seguidors i interaccions</li><li>S'han resolt els problemes amb les històries.</li><li>Millores generals d'estabilitat.</li><li>Valora'ns amb 5 estrelles per a més funcions</li></ul>"
+    "<ul><li>S'ha solucionat la sincronització de seguidors i interaccions</li><li>Recordatori de notificacions de nous seguidors</li><li>Nova cerca de perfils per a destacats, històries i foto de perfil</li><li>Conserva o suprimeix l'historial del compte en tancar la sessió</li><li>Canvi de compte més segur i guia d'inici de sessió.</li><li>S'ha solucionat el seguiment/deixar de seguir</li><li>S'han resolt problemes amb les històries.</li><li>Millores generals d'estabilitat.</li><li>Valora'ns amb 5 estrelles per a més funcions</li></ul>"
   ],
   "mk": [
-    "<b>Што е ново</b>",
-    "<ul><li>Зачувајте или избришете ја историјата на сметката при одјавување</li><li>Побезбедно префрлување сметки и насоки за најавување.</li><li>Поправено следење/отследување</li><li>Поправена синхронизација на следбеници и интеракции</li><li>Решени проблеми со приказните.</li><li>Општи подобрувања на стабилноста.</li><li>Оценете нè со 5 ѕвезди за повеќе функции</li></ul>"
+    "<b>Што има ново</b>",
+    "<ul><li>Поправена е синхронизацијата на следбеници и интеракции</li><li>Потсетник за известувања за нови следбеници</li><li>Ново пребарување на профил за истакнати содржини, приказни и профилна фотографија</li><li>Зачувајте ја или избришете ја историјата на сметката при одјавување</li><li>Побезбедно префрлање сметки и упатства за најавување.</li><li>Поправено е следење/отследување</li><li>Решени се проблемите со приказните.</li><li>Општи подобрувања на стабилноста.</li><li>Оценете нè со 5 ѕвезди за повеќе функции</li></ul>"
   ],
   "sq": [
     "<b>Çfarë ka të re</b>",
-    "<ul><li>Ruani ose fshini historikun e llogarisë kur dilni</li><li>Ndërrim më i sigurt i llogarisë dhe udhëzime për hyrjen.</li><li>U rregullua Ndjekja/Heqja e ndjekjes</li><li>U rregullua sinkronizimi i ndjekësve dhe ndërveprimeve</li><li>U zgjidhën problemet me historitë.</li><li>Përmirësime të përgjithshme të stabilitetit.</li><li>Na vlerësoni me 5 yje për më shumë veçori</li></ul>"
+    "<ul><li>U rregullua sinkronizimi i ndjekësve dhe ndërveprimeve</li><li>Kujtesë për njoftimet e ndjekësve të rinj</li><li>Kërkim i ri i profilit për pikat kryesore, historitë dhe foton e profilit</li><li>Ruani ose fshini historikun e llogarisë kur dilni</li><li>Ndërrim më i sigurt i llogarive dhe udhëzime për hyrjen.</li><li>U rregullua Ndjekja/Heqja e ndjekjes</li><li>U zgjidhën problemet me historitë.</li><li>Përmirësime të përgjithshme të qëndrueshmërisë.</li><li>Na vlerësoni me 5 yje për më shumë veçori</li></ul>"
   ],
   "ml": [
     "<b>പുതിയതെന്താണ്</b>",
-    "<ul><li>ലോഗ് ഔട്ട് ചെയ്യുമ്പോൾ അക്കൗണ്ട് ചരിത്രം സൂക്ഷിക്കുക അല്ലെങ്കിൽ ഇല്ലാതാക്കുക</li><li>കൂടുതൽ സുരക്ഷിതമായ അക്കൗണ്ട് മാറ്റലും ലോഗിൻ നിർദ്ദേശങ്ങളും.</li><li>ഫോളോ/അൺഫോളോ ശരിയാക്കി</li><li>ഫോളോവേഴ്‌സ്, ഇന്ററാക്ഷൻസ് സിങ്ക് ശരിയാക്കി</li><li>സ്റ്റോറീസിലെ പ്രശ്നങ്ങൾ പരിഹരിച്ചു.</li><li>പൊതുവായ സ്ഥിരത മെച്ചപ്പെടുത്തലുകൾ.</li><li>കൂടുതൽ ഫീച്ചറുകൾക്കായി ഞങ്ങൾക്ക് 5 നക്ഷത്രങ്ങൾ നൽകുക</li></ul>"
+    "<ul><li>ഫോളോവേഴ്‌സ്, ഇന്ററാക്ഷൻസ് സിങ്ക് പരിഹരിച്ചു</li><li>പുതിയ ഫോളോവേഴ്‌സ് നോട്ടിഫിക്കേഷൻ ഓർമ്മപ്പെടുത്തൽ</li><li>ഹൈലൈറ്റുകൾ, സ്റ്റോറികൾ, പ്രൊഫൈൽ ഫോട്ടോ എന്നിവയ്ക്കായി പുതിയ പ്രൊഫൈൽ തിരയൽ</li><li>ലോഗ് ഔട്ട് ചെയ്യുമ്പോൾ അക്കൗണ്ട് ഹിസ്റ്ററി നിലനിർത്തുകയോ ഇല്ലാതാക്കുകയോ ചെയ്യുക</li><li>കൂടുതൽ സുരക്ഷിതമായ അക്കൗണ്ട് സ്വിച്ചിംഗും ലോഗിൻ മാർഗ്ഗനിർദ്ദേശവും.</li><li>ഫോളോ/അൺഫോളോ പരിഹരിച്ചു</li><li>സ്റ്റോറീസുമായി ബന്ധപ്പെട്ട പ്രശ്നങ്ങൾ പരിഹരിച്ചു.</li><li>പൊതുവായ സ്ഥിരത മെച്ചപ്പെടുത്തലുകൾ.</li><li>കൂടുതൽ ഫീച്ചറുകൾക്കായി ഞങ്ങൾക്ക് 5 നക്ഷത്രങ്ങൾ നൽകുക</li></ul>"
   ],
   "sr": [
     "<b>Шта је ново</b>",
-    "<ul><li>Задржите или избришите историју налога приликом одјављивања</li><li>Безбедније пребацивање налога и упутства за пријаву.</li><li>Поправљено праћење/престанак праћења</li><li>Поправљена синхронизација пратилаца и интеракција</li><li>Решени проблеми са причама.</li><li>Општа побољшања стабилности.</li><li>Оцените нас са 5 звездица за више функција</li></ul>"
+    "<ul><li>Исправљена синхронизација пратилаца и интеракција</li><li>Подсетник за обавештења о новим пратиоцима</li><li>Нова претрага профила за истакнуте објаве, приче и профилну фотографију</li><li>Задржите или избришите историју налога приликом одјављивања</li><li>Безбедније пребацивање налога и упутства за пријављивање.</li><li>Исправљено праћење/престанак праћења</li><li>Решени проблеми са причама.</li><li>Општа побољшања стабилности.</li><li>Оцените нас са 5 звездица за више функција</li></ul>"
   ],
   "sv": [
     "<b>Nyheter</b>",
-    "<ul><li>Behåll eller radera kontohistorik vid utloggning</li><li>Säkrare kontobyte och inloggningshjälp.</li><li>Följ/Sluta följa åtgärdat</li><li>Synkronisering av följare och interaktioner åtgärdad</li><li>Löste problem med händelser.</li><li>Allmänna stabilitetsförbättringar.</li><li>Betygsätt oss med 5 stjärnor för fler funktioner</li></ul>"
+    "<ul><li>Synkronisering av följare och interaktioner åtgärdad</li><li>Påminnelse om aviseringar för nya följare</li><li>Ny profilsökning för höjdpunkter, händelser och profilbild</li><li>Behåll eller radera kontohistorik vid utloggning</li><li>Säkrare kontobyte och inloggningsvägledning.</li><li>Följ/sluta följa åtgärdad</li><li>Problem med händelser lösta.</li><li>Allmänna stabilitetsförbättringar.</li><li>Betygsätt oss med 5 stjärnor för fler funktioner</li></ul>"
   ],
   "ko": [
     "<b>새로운 기능</b>",
-    "<ul><li>로그아웃 시 계정 기록 유지 또는 삭제</li><li>더 안전한 계정 전환 및 로그인 안내.</li><li>팔로우/언팔로우 문제 수정</li><li>팔로워 및 상호작용 동기화 문제 수정</li><li>스토리 관련 문제 해결.</li><li>전반적인 안정성 개선.</li><li>더 많은 기능을 위해 별 5개로 평가해 주세요</li></ul>"
+    "<ul><li>팔로워 및 상호작용 동기화 수정</li><li>새 팔로워 알림 리마인더</li><li>하이라이트, 스토리 및 프로필 사진을 위한 새로운 프로필 검색</li><li>로그아웃 시 계정 기록 유지 또는 삭제</li><li>더 안전한 계정 전환 및 로그인 안내.</li><li>팔로우/언팔로우 수정</li><li>스토리 관련 문제 해결.</li><li>전반적인 안정성 개선.</li><li>더 많은 기능을 원하시면 별점 5점을 남겨주세요</li></ul>"
   ],
   "af": [
     "<b>Wat is nuut</b>",
-    "<ul><li>Behou of vee rekeninggeskiedenis uit wanneer jy uitteken</li><li>Veiliger rekeningwisseling en aanmeldingsleiding.</li><li>Volg/Ontvolg reggestel</li><li>Volgelinge- en interaksiesinkronisering reggestel</li><li>Probleme met stories opgelos.</li><li>Algemene stabiliteitsverbeterings.</li><li>Gradeer ons 5 sterre vir meer kenmerke</li></ul>"
+    "<ul><li>Sinchronisasie van volgers en interaksies reggestel</li><li>Kennisgewingherinnering vir nuwe volgers</li><li>Nuwe profielsoektog vir hoogtepunte, stories en profielfoto</li><li>Behou of verwyder rekeninggeskiedenis wanneer jy afmeld</li><li>Veiliger rekeningwisseling en aanmeldleiding.</li><li>Volg/Ontvolg reggestel</li><li>Probleme met stories opgelos.</li><li>Algemene stabiliteitsverbeterings.</li><li>Gradeer ons 5 sterre vir meer funksies</li></ul>"
   ],
   "in": [
     "<b>Apa yang Baru</b>",
-    "<ul><li>Simpan atau hapus riwayat akun saat keluar</li><li>Peralihan akun yang lebih aman dan panduan masuk.</li><li>Ikuti/Berhenti Mengikuti Diperbaiki</li><li>Sinkronisasi Pengikut dan Interaksi Diperbaiki</li><li>Masalah pada cerita telah diatasi.</li><li>Peningkatan stabilitas umum.</li><li>Beri Kami Nilai 5 Bintang Untuk Fitur Lainnya</li></ul>"
+    "<ul><li>Sinkronisasi Pengikut dan Interaksi Diperbaiki</li><li>Pengingat Notifikasi Pengikut Baru</li><li>Pencarian Profil Baru untuk Sorotan, Cerita, dan Foto Profil</li><li>Simpan atau hapus riwayat akun saat keluar</li><li>Peralihan akun yang lebih aman dan panduan masuk.</li><li>Ikuti/Batal Ikuti Diperbaiki</li><li>Masalah pada cerita telah diatasi.</li><li>Peningkatan stabilitas umum.</li><li>Beri Kami Nilai 5 Bintang untuk Fitur Lainnya</li></ul>"
   ],
   "ms": [
     "<b>Apa yang Baharu</b>",
-    "<ul><li>Simpan atau padam sejarah akaun semasa log keluar</li><li>Penukaran akaun yang lebih selamat dan panduan log masuk.</li><li>Ikuti/Nyahikuti Dibaiki</li><li>Penyegerakan Pengikut dan Interaksi Dibaiki</li><li>Isu berkaitan cerita telah diselesaikan.</li><li>Penambahbaikan kestabilan umum.</li><li>Nilaikan Kami 5 Bintang Untuk Lebih Banyak Ciri</li></ul>"
+    "<ul><li>Penyegerakan Pengikut dan Interaksi Dibaiki</li><li>Peringatan Pemberitahuan Pengikut Baharu</li><li>Carian Profil Baharu untuk Sorotan, Cerita dan Foto Profil</li><li>Simpan atau padam sejarah akaun apabila log keluar</li><li>Penukaran akaun yang lebih selamat dan panduan log masuk.</li><li>Ikut/Nyahikut Dibaiki</li><li>Isu berkaitan cerita telah diselesaikan.</li><li>Penambahbaikan kestabilan umum.</li><li>Nilaikan Kami 5 Bintang untuk Lebih Banyak Ciri</li></ul>"
   ],
   "el": [
     "<b>Τι νέο υπάρχει</b>",
-    "<ul><li>Διατήρηση ή διαγραφή ιστορικού λογαριασμού κατά την αποσύνδεση</li><li>Ασφαλέστερη εναλλαγή λογαριασμών και οδηγίες σύνδεσης.</li><li>Διορθώθηκε η παρακολούθηση/κατάργηση παρακολούθησης</li><li>Διορθώθηκε ο συγχρονισμός ακολούθων και αλληλεπιδράσεων</li><li>Επιλύθηκαν προβλήματα με τις ιστορίες.</li><li>Γενικές βελτιώσεις σταθερότητας.</li><li>Βαθμολογήστε μας με 5 αστέρια για περισσότερες λειτουργίες</li></ul>"
+    "<ul><li>Διορθώθηκε ο συγχρονισμός ακολούθων και αλληλεπιδράσεων</li><li>Υπενθύμιση ειδοποιήσεων νέων ακολούθων</li><li>Νέα αναζήτηση προφίλ για highlights, ιστορίες και φωτογραφία προφίλ</li><li>Διατηρήστε ή διαγράψτε το ιστορικό λογαριασμού κατά την αποσύνδεση</li><li>Ασφαλέστερη εναλλαγή λογαριασμών και οδηγίες σύνδεσης.</li><li>Διορθώθηκε η παρακολούθηση/διακοπή παρακολούθησης</li><li>Επιλύθηκαν προβλήματα με τις ιστορίες.</li><li>Γενικές βελτιώσεις σταθερότητας.</li><li>Βαθμολογήστε μας με 5 αστέρια για περισσότερες λειτουργίες</li></ul>"
   ],
   "it": [
     "<b>Novità</b>",
-    "<ul><li>Mantieni o elimina la cronologia dell'account quando esci</li><li>Cambio account più sicuro e guida all'accesso.</li><li>Risolto problema Segui/Non seguire più</li><li>Risolta sincronizzazione follower e interazioni</li><li>Risolti problemi con le storie.</li><li>Miglioramenti generali della stabilità.</li><li>Valutaci 5 stelle per più funzionalità</li></ul>"
+    "<ul><li>Sincronizzazione di follower e interazioni risolta</li><li>Promemoria notifiche nuovi follower</li><li>Nuova ricerca profilo per storie in evidenza, storie e foto profilo</li><li>Mantieni o elimina la cronologia dell'account al momento della disconnessione</li><li>Cambio account più sicuro e guida all'accesso.</li><li>Segui/Non seguire più risolto</li><li>Risolti i problemi con le storie.</li><li>Miglioramenti generali della stabilità.</li><li>Valutaci con 5 stelle per più funzionalità</li></ul>"
   ],
   "es": [
     "<b>Novedades</b>",
-    "<ul><li>Conserva o elimina el historial de la cuenta al cerrar sesión</li><li>Cambio de cuenta más seguro y guía de inicio de sesión.</li><li>Seguir/Dejar de seguir corregido</li><li>Sincronización de seguidores e interacciones corregida</li><li>Problemas con las historias resueltos.</li><li>Mejoras generales de estabilidad.</li><li>Califícanos con 5 estrellas para más funciones</li></ul>"
+    "<ul><li>Sincronización de seguidores e interacciones corregida</li><li>Recordatorio de notificaciones de nuevos seguidores</li><li>Nueva búsqueda de perfiles para historias destacadas, historias y foto de perfil</li><li>Conserva o elimina el historial de la cuenta al cerrar sesión</li><li>Cambio de cuenta más seguro y guía de inicio de sesión.</li><li>Seguir/Dejar de seguir corregido</li><li>Problemas con las historias resueltos.</li><li>Mejoras generales de estabilidad.</li><li>Califícanos con 5 estrellas para más funciones</li></ul>"
   ],
   "et": [
     "<b>Mis on uut</b>",
-    "<ul><li>Säilita või kustuta konto ajalugu väljalogimisel</li><li>Turvalisem kontode vahetamine ja sisselogimise juhised.</li><li>Jälgimine / jälgimise lõpetamine parandatud</li><li>Jälgijate ja interaktsioonide sünkroonimine parandatud</li><li>Lugudega seotud probleemid lahendatud.</li><li>Üldised stabiilsuse täiustused.</li><li>Hinda meid 5 tärniga, et saada rohkem funktsioone</li></ul>"
+    "<ul><li>Jälgijate ja interaktsioonide sünkroonimine parandatud</li><li>Uute jälgijate teavituste meeldetuletus</li><li>Uus profiiliotsing esiletõstmiste, lugude ja profiilifoto jaoks</li><li>Säilita või kustuta konto ajalugu väljalogimisel</li><li>Turvalisem kontode vahetamine ja sisselogimisjuhised.</li><li>Jälgimine / jälgimise lõpetamine parandatud</li><li>Lugudega seotud probleemid lahendatud.</li><li>Üldised stabiilsuse täiustused.</li><li>Hinda meid 5 tärniga, et saada rohkem funktsioone</li></ul>"
   ],
   "cs": [
     "<b>Co je nového</b>",
-    "<ul><li>Ponechat nebo smazat historii účtu při odhlášení</li><li>Bezpečnější přepínání účtů a pokyny k přihlášení.</li><li>Opraveno sledování/zrušení sledování</li><li>Opravena synchronizace sledujících a interakcí</li><li>Vyřešeny problémy s příběhy.</li><li>Obecná vylepšení stability.</li><li>Ohodnoťte nás 5 hvězdičkami pro více funkcí</li></ul>"
+    "<ul><li>Opravena synchronizace sledujících a interakcí</li><li>Připomenutí oznámení o nových sledujících</li><li>Nové vyhledávání profilu pro výběry, příběhy a profilovou fotku</li><li>Ponechte nebo smažte historii účtu při odhlášení</li><li>Bezpečnější přepínání účtů a pokyny k přihlášení.</li><li>Opraveno sledování / zrušení sledování</li><li>Vyřešeny problémy s příběhy.</li><li>Obecná vylepšení stability.</li><li>Ohodnoťte nás 5 hvězdičkami pro více funkcí</li></ul>"
   ],
   "eu": [
-    "<b>Berritasunak</b>",
-    "<ul><li>Gorde edo ezabatu kontuaren historia saioa amaitzean</li><li>Kontu-aldaketa seguruagoa eta saioa hasteko gida.</li><li>Jarraitu/Jarraitzeari utzi konponduta</li><li>Jarraitzaileen eta interakzioen sinkronizazioa konponduta</li><li>Istorioekin zeuden arazoak konpondu dira.</li><li>Egonkortasun-hobekuntza orokorrak.</li><li>Baloratu gaitzazu 5 izarrekin eginbide gehiagorako</li></ul>"
+    "<b>Zer berri</b>",
+    "<ul><li>Jarraitzaileen eta interakzioen sinkronizazioa konpondu da</li><li>Jarraitzaile berrien jakinarazpenen abisua</li><li>Profil-bilaketa berria aipagarrietarako, istorioetarako eta profileko argazkirako</li><li>Gorde edo ezabatu kontuaren historia saioa ixtean</li><li>Kontu-aldaketa seguruagoa eta saioa hasteko gida.</li><li>Jarraitu/Jarraitzeari utzi konpondu da</li><li>Istorioekin lotutako arazoak konpondu dira.</li><li>Egonkortasun-hobekuntza orokorrak.</li><li>Baloratu gaitzazu 5 izarrekin eginbide gehiago lortzeko</li></ul>"
   ],
   "ar": [
     "<b>ما الجديد</b>",
-    "<ul><li>الاحتفاظ بسجل الحساب أو حذفه عند تسجيل الخروج</li><li>تبديل أكثر أمانًا للحسابات وإرشادات تسجيل الدخول.</li><li>تم إصلاح مشكلة المتابعة وإلغاء المتابعة</li><li>تم إصلاح مزامنة المتابعين والتفاعلات</li><li>تم حل المشكلات المتعلقة بالقصص.</li><li>تحسينات عامة في الاستقرار.</li><li>قيّمنا بـ 5 نجوم للحصول على المزيد من الميزات</li></ul>"
+    "<ul><li>تم إصلاح مزامنة المتابعين والتفاعلات</li><li>تذكير بإشعارات المتابعين الجدد</li><li>بحث جديد في الملف الشخصي لأبرز القصص والقصص وصورة الملف الشخصي</li><li>الاحتفاظ بسجل الحساب أو حذفه عند تسجيل الخروج</li><li>تبديل أكثر أمانًا بين الحسابات وإرشادات تسجيل الدخول.</li><li>تم إصلاح المتابعة وإلغاء المتابعة</li><li>تم حل المشكلات المتعلقة بالقصص.</li><li>تحسينات عامة في الاستقرار.</li><li>قيّمنا بـ 5 نجوم للحصول على المزيد من الميزات</li></ul>"
   ],
   "vi": [
     "<b>Có gì mới</b>",
-    "<ul><li>Giữ hoặc xóa lịch sử tài khoản khi đăng xuất</li><li>Chuyển đổi tài khoản an toàn hơn và hướng dẫn đăng nhập.</li><li>Đã sửa lỗi Theo dõi/Bỏ theo dõi</li><li>Đã sửa lỗi đồng bộ người theo dõi và tương tác</li><li>Đã giải quyết các sự cố với tin.</li><li>Cải thiện độ ổn định chung.</li><li>Đánh giá chúng tôi 5 sao để có thêm tính năng</li></ul>"
+    "<ul><li>Đã sửa lỗi đồng bộ hóa người theo dõi và tương tác</li><li>Lời nhắc thông báo người theo dõi mới</li><li>Tìm kiếm hồ sơ mới cho Tin nổi bật, Tin (Stories) và Ảnh đại diện</li><li>Giữ hoặc xóa lịch sử tài khoản khi đăng xuất</li><li>Chuyển đổi tài khoản an toàn hơn và hướng dẫn đăng nhập.</li><li>Đã sửa lỗi Theo dõi/Bỏ theo dõi</li><li>Đã giải quyết các sự cố với Tin (Stories).</li><li>Cải thiện độ ổn định chung.</li><li>Đánh giá chúng tôi 5 sao để có thêm tính năng</li></ul>"
   ],
   "th": [
     "<b>มีอะไรใหม่</b>",
-    "<ul><li>เก็บหรือลบประวัติบัญชีเมื่อออกจากระบบ</li><li>การสลับบัญชีที่ปลอดภัยยิ่งขึ้นและคำแนะนำในการเข้าสู่ระบบ</li><li>แก้ไขการติดตาม/เลิกติดตามแล้ว</li><li>แก้ไขการซิงค์ผู้ติดตามและการโต้ตอบแล้ว</li><li>แก้ไขปัญหาเกี่ยวกับสตอรี่แล้ว</li><li>ปรับปรุงความเสถียรโดยทั่วไป</li><li>ให้คะแนนเรา 5 ดาวเพื่อรับฟีเจอร์เพิ่มเติม</li></ul>"
+    "<ul><li>แก้ไขการซิงค์ผู้ติดตามและการโต้ตอบแล้ว</li><li>การแจ้งเตือนผู้ติดตามใหม่</li><li>การค้นหาโปรไฟล์ใหม่สำหรับไฮไลต์ สตอรี่ และรูปโปรไฟล์</li><li>เก็บหรือลบประวัติบัญชีเมื่อออกจากระบบ</li><li>การสลับบัญชีที่ปลอดภัยยิ่งขึ้นและคำแนะนำการเข้าสู่ระบบ</li><li>แก้ไขการติดตาม/เลิกติดตามแล้ว</li><li>แก้ไขปัญหาเกี่ยวกับสตอรี่แล้ว</li><li>ปรับปรุงความเสถียรโดยทั่วไป</li><li>ให้คะแนนเรา 5 ดาวเพื่อฟีเจอร์เพิ่มเติม</li></ul>"
   ],
   "ja": [
     "<b>新機能</b>",
-    "<ul><li>ログアウト時にアカウント履歴を保持または削除</li><li>より安全なアカウント切り替えとログインガイダンス。</li><li>フォロー/フォロー解除の不具合を修正</li><li>フォロワーとインタラクションの同期を修正</li><li>ストーリーズの問題を解決しました。</li><li>全体的な安定性の向上。</li><li>さらに多くの機能を利用するために5つ星の評価をお願いします</li></ul>"
+    "<ul><li>フォロワーとインタラクションの同期を修正しました</li><li>新しいフォロワーの通知リマインダー</li><li>ハイライト、ストーリーズ、プロフィール写真の新しいプロフィール検索</li><li>ログアウト時にアカウント履歴を保持または削除</li><li>より安全なアカウント切り替えとログインガイダンス。</li><li>フォロー／フォロー解除を修正しました</li><li>ストーリーズに関する問題を解決しました。</li><li>全般的な安定性の向上。</li><li>さらなる機能のために5つ星の評価をお願いします</li></ul>"
   ],
   "az": [
     "<b>Yeniliklər</b>",
-    "<ul><li>Çıxış edərkən hesab tarixçəsini saxlayın və ya silin</li><li>Daha təhlükəsiz hesab dəyişdirmə və giriş təlimatı.</li><li>İzləmə/İzləmədən çıxarma düzəldildi</li><li>İzləyicilərin və qarşılıqlı əlaqələrin sinxronizasiyası düzəldildi</li><li>Hekayələrlə bağlı problemlər həll edildi.</li><li>Ümumi sabitlik təkmilləşdirmələri.</li><li>Daha çox funksiya üçün bizə 5 ulduz verin</li></ul>"
+    "<ul><li>İzləyicilər və qarşılıqlı əlaqələrin sinxronizasiyası düzəldildi</li><li>Yeni izləyicilər üçün bildiriş xatırlatması</li><li>Önə çıxanlar, hekayələr və profil şəkli üçün yeni profil axtarışı</li><li>Çıxış edərkən hesab tarixçəsini saxlayın və ya silin</li><li>Daha təhlükəsiz hesab dəyişdirmə və giriş təlimatı.</li><li>İzləmə/İzləmədən çıxarma düzəldildi</li><li>Hekayələrlə bağlı problemlər həll edildi.</li><li>Ümumi sabitlik təkmilləşdirmələri.</li><li>Daha çox funksiya üçün bizə 5 ulduz verin</li></ul>"
   ],
   "fa": [
     "<b>تغییرات جدید</b>",
-    "<ul><li>نگه داشتن یا حذف تاریخچه حساب هنگام خروج از سیستم</li><li>جابه‌جایی ایمن‌تر بین حساب‌ها و راهنمای ورود.</li><li>مشکل دنبال کردن/لغو دنبال کردن برطرف شد</li><li>همگام‌سازی دنبال‌کنندگان و تعاملات برطرف شد</li><li>مشکلات مربوط به استوری‌ها برطرف شد.</li><li>بهبودهای کلی پایداری.</li><li>برای امکانات بیشتر به ما ۵ ستاره بدهید</li></ul>"
+    "<ul><li>همگام‌سازی دنبال‌کنندگان و تعاملات اصلاح شد</li><li>یادآور اعلان دنبال‌کنندگان جدید</li><li>جستجوی جدید پروفایل برای هایلایت‌ها، استوری‌ها و عکس پروفایل</li><li>حفظ یا حذف تاریخچه حساب هنگام خروج از سیستم</li><li>جابه‌جایی ایمن‌تر بین حساب‌ها و راهنمای ورود.</li><li>مشکل دنبال کردن / لغو دنبال کردن اصلاح شد</li><li>مشکلات مربوط به استوری‌ها برطرف شد.</li><li>بهبودهای کلی پایداری.</li><li>برای امکانات بیشتر به ما ۵ ستاره بدهید</li></ul>"
   ],
   "pl": [
     "<b>Co nowego</b>",
-    "<ul><li>Zachowaj lub usuń historię konta podczas wylogowywania</li><li>Bezpieczniejsze przełączanie kont i wskazówki dotyczące logowania.</li><li>Naprawiono obserwowanie/przestawanie obserwowania</li><li>Naprawiono synchronizację obserwujących i interakcji</li><li>Rozwiązano problemy z relacjami.</li><li>Ogólne ulepszenia stabilności.</li><li>Oceń nas na 5 gwiazdek, aby uzyskać więcej funkcji</li></ul>"
+    "<ul><li>Naprawiono synchronizację obserwujących i interakcji</li><li>Przypomnienie o powiadomieniach o nowych obserwujących</li><li>Nowe wyszukiwanie profilu dla wyróżnionych relacji, relacji i zdjęcia profilowego</li><li>Zachowaj lub usuń historię konta podczas wylogowywania</li><li>Bezpieczniejsze przełączanie kont i wskazówki dotyczące logowania.</li><li>Naprawiono obserwowanie i przestawanie obserwowania</li><li>Rozwiązano problemy z relacjami.</li><li>Ogólne poprawki stabilności.</li><li>Oceń nas na 5 gwiazdek, aby uzyskać więcej funkcji</li></ul>"
   ],
   "da": [
     "<b>Nyheder</b>",
-    "<ul><li>Behold eller slet kontohistorik, når du logger ud</li><li>Mere sikkert kontoskift og login-vejledning.</li><li>Følg/Følg ikke længere rettet</li><li>Synkronisering af følgere og interaktioner rettet</li><li>Løste problemer med historier.</li><li>Generelle stabilitetsforbedringer.</li><li>Giv os 5 stjerner for flere funktioner</li></ul>"
+    "<ul><li>Synkronisering af følgere og interaktioner rettet</li><li>Påmindelse om notifikationer for nye følgere</li><li>Ny profilsøgning efter højdepunkter, historier og profilbillede</li><li>Behold eller slet kontohistorik, når du logger ud</li><li>Sikrere kontoskift og loginvejledning.</li><li>Følg/følg ikke længere rettet</li><li>Problemer med historier løst.</li><li>Generelle stabilitetsforbedringer.</li><li>Bedøm os med 5 stjerner for flere funktioner</li></ul>"
   ],
   "ro": [
     "<b>Ce este nou</b>",
-    "<ul><li>Păstrează sau șterge istoricul contului la deconectare</li><li>Comutare mai sigură a conturilor și ghid de conectare.</li><li>Urmărire/Anulare urmărire remediată</li><li>Sincronizarea urmăritorilor și interacțiunilor remediată</li><li>Problemele cu poveștile au fost rezolvate.</li><li>Îmbunătățiri generale de stabilitate.</li><li>Acordă-ne 5 stele pentru mai multe funcții</li></ul>"
+    "<ul><li>Sincronizarea urmăritorilor și interacțiunilor a fost remediată</li><li>Memento pentru notificările privind urmăritorii noi</li><li>Căutare nouă de profil pentru repere, povești și fotografia de profil</li><li>Păstrați sau ștergeți istoricul contului la deconectare</li><li>Comutare a conturilor mai sigură și ghid de conectare.</li><li>Urmărirea/Anularea urmăririi a fost remediată</li><li>Problemele cu poveștile au fost rezolvate.</li><li>Îmbunătățiri generale ale stabilității.</li><li>Acordați-ne 5 stele pentru mai multe funcții</li></ul>"
   ],
   "nl": [
     "<b>Wat is er nieuw</b>",
-    "<ul><li>Accountgeschiedenis behouden of verwijderen bij uitloggen</li><li>Veiliger wisselen van account en inlogbegeleiding.</li><li>Volgen/Ontvolgen opgelost</li><li>Synchronisatie van volgers en interacties opgelost</li><li>Problemen met verhalen opgelost.</li><li>Algemene stabiliteitsverbeteringen.</li><li>Beoordeel ons met 5 sterren voor meer functies</li></ul>"
+    "<ul><li>Synchronisatie van volgers en interacties opgelost</li><li>Meldingsherinnering voor nieuwe volgers</li><li>Nieuwe profielzoekfunctie voor hoogtepunten, verhalen en profielfoto</li><li>Bewaar of verwijder accountgeschiedenis bij het uitloggen</li><li>Veiliger wisselen van account en inlogbegeleiding.</li><li>Volgen/ontvolgen opgelost</li><li>Problemen met verhalen opgelost.</li><li>Algemene stabiliteitsverbeteringen.</li><li>Beoordeel ons met 5 sterren voor meer functies</li></ul>"
   ],
   "tr": [
     "<b>Yenilikler</b>",
-    "<ul><li>Çıkış yaparken hesap geçmişini saklayın veya silin</li><li>Daha güvenli hesap değiştirme ve giriş rehberi.</li><li>Takip Et/Takibi Bırak düzeltildi</li><li>Takipçiler ve Etkileşimler Senkronizasyonu düzeltildi</li><li>Hikayelerle ilgili sorunlar çözüldü.</li><li>Genel kararlılık iyileştirmeleri.</li><li>Daha Fazla Özellik İçin Bize 5 Yıldız Verin</li></ul>"
+    "<ul><li>Takipçiler ve etkileşimler senkronizasyonu düzeltildi</li><li>Yeni takipçi bildirimleri hatırlatıcısı</li><li>Öne çıkanlar, hikayeler ve profil fotoğrafı için yeni profil araması</li><li>Çıkış yaparken hesap geçmişini saklayın veya silin</li><li>Daha güvenli hesap değiştirme ve giriş rehberi.</li><li>Takip etme/takipten çıkma düzeltildi</li><li>Hikayelerle ilgili sorunlar çözüldü.</li><li>Genel kararlılık iyileştirmeleri.</li><li>Daha fazla özellik için bize 5 yıldız verin</li></ul>"
   ]
   }
 }
