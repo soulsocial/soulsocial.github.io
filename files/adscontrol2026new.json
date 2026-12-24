@@ -1,5 +1,5 @@
 {
-    "listUpdateThresholdHours": 6,
+    "listUpdateThresholdHours": 4,
     
   "adConfig": {
   "show_native_login": false,
